@@ -28,9 +28,7 @@ ros2 action send_goal /gripper_controller/gripper_cmd control_msgs/action/Grippe
 
 `position=-0.055` 为打开位置，接近 `-0.0027` 为闭合位置。
 
-启动时，`spawn_entity` 成功插入模型后，Gazebo 的 `gazebo_ros2_control` 插件才会创建 `/controller_manager`；launch 会依次启动 `joint_state_broadcaster` 和 `arm_controller`。若仍没有 `/controller_manager/list_controllers`，请先查找 `gzserver` 在 `spawn_entity` 输出后的第一条 `gazebo_ros2_control` 错误，而不是 spawner 的等待日志。
 
-仿真验证 ROS 图、轨迹控制和模型，无法验证 RTDE、SDK、网络重连、控制柜安全状态或 `servoj` 实时行为。
 
 ## 2. 目录结构
 
